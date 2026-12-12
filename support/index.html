@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support · Shop2Books</title>
+<meta name="description" content="Get help with Shop2Books: contact us and answers to common questions.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<div class="dark">
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><span class="mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0d1b36" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11a3 3 0 0 1 3 3v12H7a3 3 0 0 1-3-3z"/><path d="M8 10h6M8 14h4"/><path d="M18 8h2v12"/></svg></span><span>Shop<b>2</b>Books</span></a>
+<nav><a href="/#features">Features</a><a href="/#how">How it works</a><a href="/support/">Support</a><a class="btn amber" href="#contact">Get a demo</a></nav>
+</div></header>
+<div class="page-head"><div class="wrap doc">
+<div class="eyebrow">Support</div>
+<h1>How can we help?</h1>
+<p class="lead">Questions about setting up or using Shop2Books, or want to see it first? Get in touch.</p>
+</div></div>
+</div>
+
+<section><div class="wrap doc">
+<h2 id="contact">Contact us</h2>
+<div class="contact">
+<p>Email us for a demo or for help, and we'll reply by email.</p>
+<p><button class="btn navy" id="show-email" type="button">Show email address</button><a class="btn navy" id="email-link" hidden></a></p>
+<noscript><p>Turn on JavaScript in your browser to see our email address.</p></noscript>
+</div>
+<script>
+document.getElementById('show-email').addEventListener('click', function () {
+var c = [98,101,110,106,111,65,102,119,112,108,106,117,98,47,100,112,110];
+var s = c.map(function (n) { return String.fromCharCode(n - 1); }).join('');
+var a = document.getElementById('email-link');
+a.href = 'mai' + 'lto:' + s;
+a.textContent = s;
+a.hidden = false;
+this.hidden = true;
+});
+</script>
+
+<h2>Help us help you faster</h2>
+<p>When something looks wrong, tell us:</p>
+<ul>
+<li>the shop and platform (Shopee, Lazada or Shopify)</li>
+<li>the order or refund number</li>
+<li>a screenshot of the message Shop2Books shows on it</li>
+</ul>
+
+<h2>Common questions</h2>
+<details><summary>Which platforms does it work with?</summary><p>Shopee, Lazada and Shopify. For Shopee, that includes cross-border shops selling to Singapore, the Philippines and Thailand.</p></details>
+<details><summary>Which Odoo do I need?</summary><p>Odoo 20. The free Community edition is enough. Shop2Books is installed in your own Odoo as an add-on.</p></details>
+<details><summary>When is a sale booked?</summary><p>On the day its parcel ships, as one sales receipt or invoice per shipment. Orders that are paid but not yet shipped are listed on the Paid, Not Shipped report for month end.</p></details>
+<details><summary>Will it post to my books without me?</summary><p>Not unless you switch it on. By default every document is a draft that waits on the To Review screen. If you let a shop post on its own, only documents that match the platform's figures are posted; the rest still wait for you.</p></details>
+<details><summary>How are refunds, returns and fees handled?</summary><p>Refunds and returns are booked as credit notes. After each month ends, the fees, shipping costs and ads Shopee or Lazada kept come in one draft journal entry.</p></details>
+<details><summary>What about shops in other currencies?</summary><p>Sales are converted at the exchange rates in your Odoo. If your company's currency is MYR, Shop2Books can download Bank Negara Malaysia's 17:00 middle rate every evening. At month end it can revalue open foreign-currency balances too.</p></details>
+<details><summary>Can Shop2Books see my sales?</summary><p>No. Your Odoo talks to the platforms directly, and your orders are stored only in your own Odoo. See the <a href="/privacy/">privacy policy</a>.</p></details>
+<details><summary>Can I try it first?</summary><p>Yes. <a href="#contact">Message us</a> for a live demo with real orders in Odoo.</p></details>
+</div></section>
+
+<footer class="dark"><div class="wrap">
+<div><a class="brand" href="/"><span class="mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0d1b36" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11a3 3 0 0 1 3 3v12H7a3 3 0 0 1-3-3z"/><path d="M8 10h6M8 14h4"/><path d="M18 8h2v12"/></svg></span><span>Shop<b>2</b>Books</span></a>
+<p class="fine">Shopee, Lazada, Shopify and Odoo are trademarks of their owners. Shop2Books is not affiliated with them.</p></div>
+<div><a href="/support/">Support</a><a href="/privacy/">Privacy</a></div>
+</div></footer>
+</body>
+</html>
