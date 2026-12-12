@@ -5,53 +5,68 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Shop2Books: Shopee, Lazada and Shopify bookkeeping for Odoo</title>
 <meta name="description" content="Shop2Books books your Shopee, Lazada and Shopify sales straight into Odoo, ready for your accountant.">
+<meta name="theme-color" content="#0b1730">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shop2Books">
+<meta property="og:url" content="https://evokita.com/">
+<meta property="og:title" content="Shop2Books: Shopee, Lazada and Shopify bookkeeping for Odoo">
+<meta property="og:description" content="Shop2Books books your Shopee, Lazada and Shopify sales straight into Odoo, ready for your accountant.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-<div class="dark">
-<header class="top"><div class="wrap">
-<a class="brand" href="/"><span class="mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0d1b36" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11a3 3 0 0 1 3 3v12H7a3 3 0 0 1-3-3z"/><path d="M8 10h6M8 14h4"/><path d="M18 8h2v12"/></svg></span><span>Shop<b>2</b>Books</span></a>
-<nav><a href="#features">Features</a><a href="#how">How it works</a><a href="/support/">Support</a><a class="btn amber" href="/support/#contact">Get a demo</a></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/"><span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h11a3 3 0 0 1 3 3v12H7a3 3 0 0 1-3-3z"/><path d="M8 10h6M8 14h4"/><path d="M18 8h2v12"/></svg></span><span>Shop<b>2</b>Books</span></a>
+<nav class="nav" aria-label="Main"><a href="/#features">Features</a><a href="/#how">How it works</a><a href="/support/">Support</a><a class="btn btn-primary" href="/support/#contact">Get a demo</a></nav>
 </div></header>
 
+<main>
 <div class="hero"><div class="wrap">
 <div>
-<div class="eyebrow">For Malaysian online sellers</div>
+<span class="badge">For Malaysian online sellers</span>
 <h1>Stop keying in <em>marketplace orders.</em></h1>
 <p class="lead">Shop2Books books your <strong>Shopee, Lazada and Shopify</strong> sales straight into <strong>Odoo</strong>, ready for your accountant.</p>
-<div class="actions"><a class="btn amber" href="/support/#contact">Get a demo</a><a class="btn ghost" href="#how">See how it works</a></div>
+<div class="actions"><a class="btn btn-primary" href="/support/#contact">Get a demo<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-outline" href="#how">See how it works</a></div>
+<p class="hero-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Runs inside your own Odoo 20. No Enterprise licence needed.</p>
 </div>
-<div class="flow" aria-label="Example: a Shopee order booked as a sales receipt in Odoo">
-<div class="pills"><div class="pill">Shopee</div><div class="pill">Lazada</div><div class="pill">Shopify</div></div>
-<svg width="40" height="28" viewBox="0 0 64 40" fill="none" stroke="#2ec4b6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h52M42 6l14 14-14 14"/></svg>
-<div class="receipt">
-<div class="row"><span class="title">Sales Receipt</span><span class="tag">Booked automatically</span></div>
-<div class="meta">Order 261128CWRT0008 · Shipped 28 Nov 2026</div>
-<div class="row line"><span>Courtwave Badminton Racket × 1</span><span>MYR 295.00</span></div>
-<div class="row line"><span>Courtwave Shuttlecocks, tube of 12 × 2</span><span>MYR 80.00</span></div>
-<div class="row total"><span>Total</span><span>MYR 375.00</span></div>
-<div class="paid"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0b7a70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Paid into the shop's wallet journal</div>
-</div>
+<div class="window" role="img" aria-label="Example: marketplace orders booked as documents in Odoo">
+<div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><b>Booked in Odoo</b><span>Example</span></div>
+<table class="docs" aria-hidden="true">
+<thead><tr><th>Document</th><th class="num">Amount (MYR)</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td><strong>Sales Receipt</strong><small>Shopee · 261128CWRT0008</small></td><td class="num">375.00</td><td><span class="chip">Draft</span></td></tr>
+<tr><td><strong>Sales Receipt</strong><small>Lazada · 1043287765</small></td><td class="num">129.00</td><td><span class="chip posted">Posted</span></td></tr>
+<tr><td><strong>Credit Note</strong><small>Shopify · #1048 refund</small></td><td class="num">−59.00</td><td><span class="chip">Draft</span></td></tr>
+<tr><td><strong>Journal Entry</strong><small>Shopee · November fees</small></td><td class="num">412.30</td><td><span class="chip">Draft</span></td></tr>
+</tbody>
+</table>
+<div class="window-foot" aria-hidden="true">Fictional Courtwave orders, for illustration</div>
 </div>
 </div></div>
-</div>
 
-<section id="features" class="soft"><div class="wrap">
+<div class="strip"><div class="wrap"><span>Works with</span><b>Shopee</b><b>Lazada</b><b>Shopify</b><b>Odoo ERP</b></div></div>
+
+<section id="features"><div class="wrap">
+<div class="section-head">
+<div class="eyebrow">Features</div>
 <h2>Your marketplace sales, booked the way your accountant would.</h2>
 <p class="intro">Shop2Books reads each order, refund and fee from the platform and turns it into proper documents in Odoo.</p>
+</div>
 <div class="grid">
-<div class="card"><div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d1b36" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div><h3>Sales in the right month</h3><p>One sales receipt or invoice per shipment, dated the day the parcel shipped.</p></div>
-<div class="card"><div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d1b36" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div><h3>Refunds, returns and fees</h3><p>Refunds and returns become credit notes. Shopee and Lazada fees, shipping and ads come in one monthly draft entry.</p></div>
-<div class="card"><div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d1b36" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div><h3>SG, PH and TH shops, no 1:1</h3><p>Sales in other currencies are converted at real rates. Bank Negara Malaysia's daily rates can be fetched for you.</p></div>
-<div class="card"><div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d1b36" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div><h3>See what you're owed</h3><p>Each shop has its own wallet in Odoo, in each currency. Shopee and Lazada withdrawals to your bank are booked too.</p></div>
-<div class="card"><div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d1b36" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div><h3>Nothing posts by surprise</h3><p>Documents start as drafts for you to check. Or let a shop post on its own: only documents that match the platform's figures post.</p></div>
-<div class="card"><div class="tick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0d1b36" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div><h3>Odoo Community is enough</h3><p>Runs inside your own Odoo 20. No Enterprise licence needed.</p></div>
+<div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></div><h3>Sales in the right month</h3><p>One sales receipt or invoice per shipment, dated the day the parcel shipped.</p></div>
+<div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 2.6-6.4"/><path d="M3 4v5h5"/></svg></div><h3>Refunds, returns and fees</h3><p>Refunds and returns become credit notes. Shopee and Lazada fees, shipping and ads come in one monthly draft entry.</p></div>
+<div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><h3>SG, PH and TH shops, no 1:1</h3><p>Sales in other currencies are converted at real rates. Bank Negara Malaysia's daily rates can be fetched for you.</p></div>
+<div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2H5"/><path d="M16 13.5h2"/></svg></div><h3>See what you're owed</h3><p>Each shop has its own wallet in Odoo, in each currency. Shopee and Lazada withdrawals to your bank are booked too.</p></div>
+<div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Nothing posts by surprise</h3><p>Documents start as drafts for you to check. Or let a shop post on its own: only documents that match the platform's figures post.</p></div>
+<div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></svg></div><h3>Odoo Community is enough</h3><p>Runs inside your own Odoo 20. No Enterprise licence needed.</p></div>
 </div>
 </div></section>
 
-<section id="how"><div class="wrap">
+<section id="how" class="soft"><div class="wrap">
+<div class="section-head">
+<div class="eyebrow">Getting started</div>
 <h2>How it works</h2>
+</div>
 <div class="steps">
 <div class="step"><h3>Connect your shops</h3><p>Link each Shopee, Lazada or Shopify shop to your Odoo. Orders are read straight from the platform.</p></div>
 <div class="step"><h3>Shipments become bookings</h3><p>When a parcel ships, the sales receipt or invoice is made at the platform's own figures. Refunds, fees and withdrawals follow.</p></div>
@@ -59,19 +74,30 @@
 </div>
 </div></section>
 
-<section class="dark"><div class="wrap band">
-<div><h2>Your data stays in your Odoo.</h2><p>Orders go straight from the platform to your own Odoo. We never receive them.</p></div>
-<a class="btn ghost" href="/privacy/">Read the privacy policy</a>
-</div></section>
-
 <section><div class="wrap">
-<div class="cta"><div><h2>Message us for a demo</h2><p>Watch it book real orders in Odoo, live.</p></div><a class="btn navy" href="/support/#contact">Contact us</a></div>
+<div class="panel">
+<div class="panel-body"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><div><h2>Your data stays in your Odoo.</h2><p>Orders go straight from the platform to your own Odoo. We never receive them.</p></div></div>
+<a class="btn btn-outline" href="/privacy/">Read the privacy policy</a>
+</div>
 </div></section>
 
-<footer class="dark"><div class="wrap">
-<div><a class="brand" href="/"><span class="mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0d1b36" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11a3 3 0 0 1 3 3v12H7a3 3 0 0 1-3-3z"/><path d="M8 10h6M8 14h4"/><path d="M18 8h2v12"/></svg></span><span>Shop<b>2</b>Books</span></a>
-<p class="fine">Shopee, Lazada, Shopify and Odoo are trademarks of their owners. Shop2Books is not affiliated with them. The order shown is an example.</p></div>
-<div><a href="/support/">Support</a><a href="/privacy/">Privacy</a></div>
+<section class="tight"><div class="wrap">
+<div class="cta">
+<h2>Message us for a demo</h2>
+<p>Watch it book real orders in Odoo, live.</p>
+<div class="actions"><a class="btn btn-dark" href="/support/#contact">Contact us<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div>
+</div></section>
+</main>
+
+<footer class="site-footer"><div class="wrap">
+<div class="footer-top">
+<div class="footer-brand"><a class="brand" href="/"><span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h11a3 3 0 0 1 3 3v12H7a3 3 0 0 1-3-3z"/><path d="M8 10h6M8 14h4"/><path d="M18 8h2v12"/></svg></span><span>Shop<b>2</b>Books</span></a>
+<p>Shopee, Lazada and Shopify sales, booked straight into your own Odoo.</p></div>
+<div><h4>Product</h4><ul><li><a href="/#features">Features</a></li><li><a href="/#how">How it works</a></li></ul></div>
+<div><h4>Help</h4><ul><li><a href="/support/">Support</a></li><li><a href="/support/#contact">Contact us</a></li><li><a href="/privacy/">Privacy policy</a></li></ul></div>
+</div>
+<div class="footer-bottom"><p>© 2026 Shop2Books</p><p>Shopee, Lazada, Shopify and Odoo are trademarks of their owners. Shop2Books is not affiliated with them. The documents shown are examples.</p></div>
 </div></footer>
 </body>
 </html>
